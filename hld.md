@@ -75,13 +75,14 @@ Storage    = 6B  × 500 bytes = 3 TB
 
 ### 1. HLD Diagram
 ![alt text](<Screenshot 2026-12-01 185630.png>)
-<!-- Insert diagram here -->
 
 ### 2. Request Flows
 
 **Create short URL**
 ![alt text](<Screenshot 2026-12-01 185634.png>)
+
 **Redirect**
+
 ![alt text](<Screenshot 2026-12-01 185644.png>)
 ### 3. Component Roles
 
