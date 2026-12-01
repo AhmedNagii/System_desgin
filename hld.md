@@ -79,6 +79,7 @@ Storage    = 6B  × 500 bytes = 3 TB
 ### 2. Request Flows
 
 **Create short URL**
+
 ![alt text](<Screenshot 2026-12-01 185634.png>)
 
 **Redirect**
